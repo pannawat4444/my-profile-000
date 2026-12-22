@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="แบบฟอร์มสมัครสมาชิก - My Developer Portfolio" />
+    <title>สมัครสมาชิก | My Developer Portfolio</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2309090b'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23ffffff' stroke-opacity='0.22' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='%23f8fafc' font-family='Georgia,serif' font-style='italic' font-size='32'%3EM%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Prompt:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <div class="brand-wrap">
+        <a class="brand" href="index.html">My-Portfolio</a>
+      </div>
+
+      <nav class="site-nav" aria-label="เมนูหลัก">
+        <a href="index.html#about">เกี่ยวกับฉัน</a>
+        <a href="index.html#history">ประวัติส่วนตัว</a>
+        <a href="index.html#skills">ทักษะ</a>
+        <a href="index.html#projects">ผลงาน</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="register.html" class="nav-cta active" aria-current="page">
+          สมัครสมาชิก <span class="cta-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="portfolio-main register-main">
+      <section
+        class="register-card"
+        aria-labelledby="register-title"
+        data-spotlight
+      >
+        <div class="window-bar" aria-hidden="true">
+          <div class="window-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-amber"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <span class="window-plus">+</span>
+        </div>
+
+        <div class="register-inner">
+          <div class="register-header">
+            <div>
+              <p class="eyebrow">MEMBER REGISTRATION</p>
+              <h1 id="register-title">
+                สมัครสมาชิก <em class="serif-accent">Member.</em>
+              </h1>
+              <p class="register-subtitle">
+                กรุณากรอกข้อมูลด้านล่างให้ครบถ้วน ช่องที่มีเครื่องหมาย
+                <span class="required-mark">*</span> จำเป็นต้องกรอก
+              </p>
+            </div>
+            <a href="index.html" class="back-link">← กลับหน้าหลัก</a>
+          </div>
+
+          <form id="registerForm" class="register-form" action="#" method="post">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="reg-fullname">
+                  ชื่อ-นามสกุล <span class="required-mark">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="reg-fullname"
+                  name="fullname"
+                  placeholder="กรอกชื่อ-นามสกุล เช่น สมชาย ใจดี"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="reg-email">
+                  อีเมล <span class="required-mark">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="reg-email"
+                  name="email"
+                  placeholder="example@email.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="reg-password">
+                  รหัสผ่าน <span class="required-mark">*</span>
+                </label>
+                <div class="password-wrapper">
+                  <input
+                    type="password"
+                    id="reg-password"
+                    name="password"
+                    placeholder="อย่างน้อย 8 ตัวอักษร"
+                    minlength="8"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    id="togglePassword"
+                    class="password-toggle"
+                    aria-label="แสดงรหัสผ่าน"
+                    aria-pressed="false"
+                  >
+                    แสดง
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-phone">
+                  เบอร์โทรศัพท์ <span class="required-mark">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="reg-phone"
+                  name="phone"
+                  placeholder="081-234-5678"
+                  pattern="[0-9\s\-]{9,15}"
+                  title="กรุณากรอกเบอร์โทรศัพท์ 9-15 หลัก (สามารถใช้ขีดคั่นหรือเว้นวรรคได้)"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="reg-birthdate">
+                  วันเดือนปีเกิด <span class="required-mark">*</span>
+                </label>
+                <input
+                  type="date"
+                  id="reg-birthdate"
+                  name="birthdate"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="reg-education">
+                  ระดับการศึกษา <span class="required-mark">*</span>
+                </label>
+                <select id="reg-education" name="education" required>
+                  <option value="" disabled selected>-- กรุณาเลือกระดับการศึกษา --</option>
+                  <option value="high-school">มัธยมศึกษาตอนปลาย / ปวช.</option>
+                  <option value="diploma">อนุปริญญา / ปวส.</option>
+                  <option value="bachelor">ปริญญาตรี</option>
+                  <option value="master">ปริญญาโท</option>
+                  <option value="doctorate">ปริญญาเอก</option>
+                </select>
+              </div>
+
+              <fieldset class="form-fieldset form-group-full">
+                <legend>เพศ <span class="required-mark">*</span></legend>
+                <div class="choice-group">
+                  <label class="choice-item" for="gender-male">
+                    <input
+                      type="radio"
+                      id="gender-male"
+                      name="gender"
+                      value="male"
+                      required
+                    />
+                    <span>ชาย</span>
+                  </label>
+                  <label class="choice-item" for="gender-female">
+                    <input
+                      type="radio"
+                      id="gender-female"
+                      name="gender"
+                      value="female"
+                    />
+                    <span>หญิง</span>
+                  </label>
+                  <label class="choice-item" for="gender-other">
+                    <input
+                      type="radio"
+                      id="gender-other"
+                      name="gender"
+                      value="other"
+                    />
+                    <span>อื่นๆ / ไม่ระบุ</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="form-fieldset form-group-full">
+                <legend>งานอดิเรก (เลือกได้มากกว่า 1 ข้อ)</legend>
+                <div class="choice-group">
+                  <label class="choice-item" for="hobby-coding">
+                    <input
+                      type="checkbox"
+                      id="hobby-coding"
+                      name="hobbies"
+                      value="coding"
+                    />
+                    <span>เขียนโปรแกรม</span>
+                  </label>
+                  <label class="choice-item" for="hobby-reading">
+                    <input
+                      type="checkbox"
+                      id="hobby-reading"
+                      name="hobbies"
+                      value="reading"
+                    />
+                    <span>อ่านหนังสือ</span>
+                  </label>
+                  <label class="choice-item" for="hobby-music">
+                    <input
+                      type="checkbox"
+                      id="hobby-music"
+                      name="hobbies"
+                      value="music"
+                    />
+                    <span>ฟังเพลง</span>
+                  </label>
+                  <label class="choice-item" for="hobby-sports">
+                    <input
+                      type="checkbox"
+                      id="hobby-sports"
+                      name="hobbies"
+                      value="sports"
+                    />
+                    <span>เล่นกีฬา</span>
+                  </label>
+                  <label class="choice-item" for="hobby-gaming">
+                    <input
+                      type="checkbox"
+                      id="hobby-gaming"
+                      name="hobbies"
+                      value="gaming"
+                    />
+                    <span>เล่นเกม</span>
+                  </label>
+                  <label class="choice-item" for="hobby-photography">
+                    <input
+                      type="checkbox"
+                      id="hobby-photography"
+                      name="hobbies"
+                      value="photography"
+                    />
+                    <span>ถ่ายภาพ</span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">สมัครสมาชิก</button>
+              <button type="reset" class="btn-secondary">ล้างข้อมูล</button>
+            </div>
+          </form>
+
+          <div
+            id="formStatus"
+            class="form-status"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">ปาณวัฐ รักรอดจิต — Developer Portfolio</p>
+        <p class="footer-note">สร้างด้วย HTML, CSS และ JavaScript</p>
+      </div>
+    </footer>
+  </body>
+</html>

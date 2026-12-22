@@ -3,38 +3,218 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="My Developer Portfolio" />
-    <title>My Developer Portfolio</title>
+    <meta name="description" content="My Developer Portfolio - ประวัติส่วนตัวและผลงาน" />
+    <title>ปาณวัฐ รักรอดจิต | Developer Portfolio</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2309090b'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23ffffff' stroke-opacity='0.22' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' fill='%23f8fafc' font-family='Georgia,serif' font-style='italic' font-size='32'%3EM%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Prompt:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#top">My Portfolio</a>
+    <header class="site-header" id="siteHeader">
+      <div class="brand-wrap">
+        <a class="brand" href="#top">My-Portfolio</a>
+      </div>
+
       <nav class="site-nav" aria-label="เมนูหลัก">
-        <a href="#about">เกี่ยวกับฉัน</a>
+        <a href="#about" class="is-active">เกี่ยวกับฉัน</a>
+        <a href="#history">ประวัติส่วนตัว</a>
         <a href="#skills">ทักษะ</a>
         <a href="#projects">ผลงาน</a>
       </nav>
+
+      <div class="header-actions">
+        <a href="register.html" class="nav-cta">
+          สมัครสมาชิก <span class="cta-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </header>
 
     <main class="portfolio-main" id="top">
-      <section class="profile-card" id="about" aria-labelledby="profile-title">
-        <img src="images/profile.JPG" alt="รูปโปรไฟล์" class="profile-image" />
+      <section class="hero-showcase" aria-labelledby="hero-title">
+        <div class="hero-window" data-spotlight>
+          <div class="window-bar" aria-hidden="true">
+            <div class="window-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-amber"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="window-plus">+</span>
+          </div>
+
+          <div class="hero-body">
+            <h1 id="hero-title" class="hero-headline">
+              <span>ปาณวัฐ รักรอดจิต</span>
+              <span class="hero-headline-sub">
+                ครูบอล &amp; <em class="serif-accent">Portfolio.</em>
+              </span>
+            </h1>
+
+            <div class="hero-footer-row">
+              <div class="hero-subcopy">
+                <p class="hero-subcopy-primary">นักศึกษาสาขาเทคโนโลยีคอมพิวเตอร์ · มจพ.</p>
+                <p class="hero-subcopy-muted">
+                  กำลังฝึกสอนที่วิทยาลัยอาชีวศึกษาสุราษฎร์ธานี
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="#about"
+              class="scroll-cue"
+              aria-label="เลื่อนลงไปยังข้อมูลส่วนตัว"
+            >
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="profile-card"
+        id="about"
+        aria-labelledby="profile-title"
+        data-reveal
+        data-spotlight
+      >
+        <div class="profile-image-wrap">
+          <img src="images/profile.JPG" alt="รูปโปรไฟล์" class="profile-image" />
+        </div>
         <div class="profile-content">
           <p class="eyebrow">ABOUT ME</p>
-          <h1 id="profile-title">My Profile</h1>
-          <p>ชื่อ-นามสกุล: <span id="fullname">[ชื่อ-นามสกุล]</span></p>
-          <p>ชื่อเล่น: <span id="nickname">[ชื่อเล่น]</span></p>
-          <p>รหัสประจำตัว: <span id="studentID">[รหัสประจำตัว]</span></p>
-          <div class="motto">
-            <h2>คติประจำใจ</h2>
-            <p id="motto-text">[ใส่คติประจำใจของตนเอง]</p>
-          </div>
-          <button id="greetingBtn" type="button">ทักทาย</button>
-          <p id="greetingMessage" aria-live="polite">
-            ยินดีต้อนรับเข้าสู่โปรไฟล์ของฉัน
+          <h2 id="profile-title" class="profile-heading">
+            My <em class="serif-accent">Profile.</em>
+          </h2>
+          <p class="profile-lead">
+            นักพัฒนาเว็บไซต์ผู้หลงใหลในการเรียนรู้เทคโนโลยีใหม่ ๆ
+            และสร้างสรรค์ประสบการณ์ใช้งานที่เรียบหรู สวยงาม และเข้าใจง่าย
           </p>
+
+          <dl class="profile-meta">
+            <div class="profile-meta-item">
+              <dt>ชื่อ-นามสกุล</dt>
+              <dd><span id="fullname">นายปาณวัฐ รักรอดจิต</span></dd>
+            </div>
+            <div class="profile-meta-item">
+              <dt>ชื่อเล่น</dt>
+              <dd><span id="nickname">ครูบอล</span></dd>
+            </div>
+            <div class="profile-meta-item">
+              <dt>รหัสประจำตัว</dt>
+              <dd><span id="studentID">6602041xxxxxx</span></dd>
+            </div>
+          </dl>
+
+          <div class="motto">
+            <h3>คติประจำใจ</h3>
+            <p id="motto-text">ไม่มีอะไรที่เราทำไม่ได้ นอกซะจากเราไม่ทำ</p>
+          </div>
+
+          <div class="profile-actions">
+            <button id="greetingBtn" type="button" class="btn-primary">
+              ทักทาย
+            </button>
+            <p id="greetingMessage" aria-live="polite">
+              ยินดีต้อนรับเข้าสู่โปรไฟล์ของฉัน
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section history-section"
+        id="history"
+        aria-labelledby="history-title"
+        data-reveal
+        data-spotlight
+      >
+        <div class="section-heading">
+          <p class="eyebrow">PERSONAL HISTORY</p>
+          <h2 id="history-title">
+            ประวัติส่วนตัว <em class="serif-accent">&amp; journey.</em>
+          </h2>
+        </div>
+
+        <p class="bio-summary">
+          สวัสดีครับ ฉันชื่อ <strong>นายปาณวัฐ รักรอดจิต</strong> ปัจจุบันกำลังศึกษาและฝึกฝนทักษะด้านการพัฒนาเว็บไซต์
+          มีความสนใจทั้งด้านการออกแบบส่วนติดต่อผู้ใช้ (Frontend) และโครงสร้างข้อมูลที่ใช้งานง่าย
+          เป้าหมายคือการนำความรู้ด้าน HTML, CSS และ JavaScript ไปต่อยอดเป็นผลงานจริงที่มีประโยชน์ต่อผู้ใช้งาน
+        </p>
+
+        <dl class="bio-details-grid">
+          <div class="bio-detail-item" data-reveal>
+            <dt>วันเดือนปีเกิด</dt>
+            <dd>29/xxxx/2005</dd>
+          </div>
+          <div class="bio-detail-item" data-reveal>
+            <dt>การศึกษา / สาขาวิชา</dt>
+            <dd>เทคโนโลยีคอมพิวเตอร์</dd>
+          </div>
+          <div class="bio-detail-item" data-reveal>
+            <dt>สถานศึกษา</dt>
+            <dd>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</dd>
+          </div>
+          <div class="bio-detail-item" data-reveal>
+            <dt>ความสนใจหลัก</dt>
+            <dd>Web Development, UI Design</dd>
+          </div>
+          <div class="bio-detail-item" data-reveal>
+            <dt>เป้าหมายในอนาคต</dt>
+            <dd>คุณครู</dd>
+          </div>
+          <div class="bio-detail-item" data-reveal>
+            <dt>งานอดิเรก</dt>
+            <dd>เขียนโปรแกรม, อ่านหนังสือ, ฟังเพลง</dd>
+          </div>
+        </dl>
+
+        <div class="timeline-block">
+          <h3 class="timeline-heading">เส้นทางการศึกษาและประสบการณ์</h3>
+          <ol class="timeline">
+            <li class="timeline-item" data-reveal>
+              <span class="timeline-badge">ปัจจุบัน</span>
+              <div class="timeline-content">
+                <h4>กำลังศึกษาด้านเทคโนโลยีสารสนเทศ / คอมพิวเตอร์</h4>
+                <p class="timeline-place">มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</p>
+                <p>
+                  มุ่งเน้นการพัฒนาทักษะด้านการเขียนเว็บด้วย HTML, CSS, JavaScript
+                  และการออกแบบหน้าเว็บไซต์ให้รองรับทุกขนาดหน้าจอ (Responsive Design)
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item" data-reveal>
+              <span class="timeline-badge">ระดับมัธยมปลาย</span>
+              <div class="timeline-content">
+                <h4>สำเร็จการศึกษาระดับมัธยมศึกษาตอนปลาย</h4>
+                <p class="timeline-place">วิทยาลัยเทคนิคสุราษฎร์ธานี</p>
+                <p>
+                  เริ่มสนใจด้านคอมพิวเตอร์และตรรกะการเขียนโปรแกรม
+                  พร้อมฝึกทำโครงงานกลุ่มและการนำเสนอผลงาน
+                </p> 
+              </div>
+            </li>
+            <li class="timeline-item" data-reveal>
+              <span class="timeline-badge">จุดเริ่มต้น</span>
+              <div class="timeline-content">
+                <h4>เริ่มต้นศึกษาการพัฒนาเว็บไซต์ด้วยตนเอง</h4>
+                <p class="timeline-place">Self-Learning &amp; Portfolio Project</p>
+                <p>
+                  สร้างเว็บไซต์แนะนำตัวและหน้าแบบฟอร์มสมัครสมาชิก
+                  เพื่อฝึกการวางโครงสร้าง Semantic HTML การจัดการเลย์เอาต์ด้วย CSS
+                  และการเขียน JavaScript โต้ตอบกับผู้ใช้
+                </p>
+              </div>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -42,15 +222,31 @@
         class="content-section"
         id="skills"
         aria-labelledby="skills-title"
+        data-reveal
+        data-spotlight
       >
         <div class="section-heading">
           <p class="eyebrow">WHAT I KNOW</p>
-          <h2 id="skills-title">ทักษะที่สนใจ</h2>
+          <h2 id="skills-title">
+            ทักษะที่สนใจ <em class="serif-accent">&amp; stack.</em>
+          </h2>
         </div>
         <ul class="skills-list">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
+          <li data-reveal>
+            <span class="skill-index">01</span>
+            <span class="skill-name">HTML</span>
+            <span class="skill-desc">Semantic Structure &amp; Accessibility</span>
+          </li>
+          <li data-reveal>
+            <span class="skill-index">02</span>
+            <span class="skill-name">CSS</span>
+            <span class="skill-desc">Responsive Layout &amp; Motion</span>
+          </li>
+          <li data-reveal>
+            <span class="skill-index">03</span>
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-desc">Interactive UI &amp; DOM API</span>
+          </li>
         </ul>
       </section>
 
@@ -58,27 +254,48 @@
         class="content-section"
         id="projects"
         aria-labelledby="projects-title"
+        data-reveal
+        data-spotlight
       >
         <div class="section-heading">
-          <p class="eyebrow">MY WORK</p>
-          <h2 id="projects-title">ผลงานของฉัน</h2>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2 id="projects-title">
+            ผลงานของฉัน <em class="serif-accent">projects.</em>
+          </h2>
         </div>
         <div class="projects-grid">
-          <article class="project-card">
+          <article class="project-card" data-reveal>
+            <span class="project-number">01</span>
             <h3>My Developer Profile</h3>
             <p>
-              เว็บไซต์แนะนำตัวที่พัฒนาด้วย HTML, CSS และ JavaScript
-              เพื่อฝึกสร้างโครงสร้างเว็บ การตกแต่งหน้าเว็บไซต์
-              และการโต้ตอบกับผู้ใช้
+              เว็บไซต์แนะนำตัวและแสดงประวัติส่วนตัวที่พัฒนาด้วย HTML, CSS และ JavaScript
+              ออกแบบสไตล์เรียบหรูแบบ Dark Glass พร้อมแอนิเมชันนุ่มนวล
             </p>
+            <a class="project-link" href="#about">
+              ดูรายละเอียด <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="project-card" data-reveal>
+            <span class="project-number">02</span>
+            <h3>Member Registration Form</h3>
+            <p>
+              หน้าแบบฟอร์มสมัครสมาชิกที่ออกแบบให้เข้ากับธีมของ Portfolio
+              รองรับการกรอกข้อมูลครบถ้วน การตรวจสอบความถูกต้องเบื้องต้น
+              และแสดงสรุปข้อมูลหลังส่งฟอร์ม
+            </p>
+            <a class="project-link" href="register.html">
+              เปิดหน้าสมัครสมาชิก <span aria-hidden="true">↗</span>
+            </a>
           </article>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>My Developer Portfolio</p>
-      <p>สร้างด้วย HTML, CSS และ JavaScript</p>
+      <div class="footer-inner">
+        <p class="footer-brand">ปาณวัฐ รักรอดจิต — Developer Portfolio</p>
+        <p class="footer-note">สร้างด้วย HTML, CSS และ JavaScript</p>
+      </div>
     </footer>
   </body>
 </html>
